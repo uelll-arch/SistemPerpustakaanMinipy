@@ -2,7 +2,7 @@
 
 > Program perpustakaan berbasis terminal, dibangun dari tujuh struktur data yang saling terhubung.
 
-Mini Project UAS **Struktur Data** · Informatika · Matana University
+Mini Project UAS **Struktur Data** 
 
 ---
 
